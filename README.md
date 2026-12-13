@@ -11,7 +11,7 @@
 - 🎓 **B.Tech in Information Technology** at **Netaji Subhas University of Technology (NSUT)**, class of 2028 · CGPA 8.05
 - 💼 **Ex-Software Engineering Intern, Backend Systems** at **IndiaMART InterMESH** (Jun – Jul 2026)
 - 🏆 **Two-time hackathon winner:** 1st prize at **HackIIITD** (7,000+ participants) and **Devlympics, NSUT** (750+)
-- 🧠 **200+ DSA problems** solved on LeetCode and Codeforces
+- 🧠 **250+ DSA problems** solved on LeetCode and Codeforces
 - 🎖️ **PM-USP CSSS** national scholarship recipient for academic merit
 - 🔨 I build full-stack products that are **fast, measurable and safe**: from Go scoring engines and RBAC APIs to Next.js frontends and autonomous agents
 
