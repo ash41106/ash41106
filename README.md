@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="assets/header.svg" alt="Ashpreet Singh Saini — Full-stack developer, AI builder, hackathon shipper" width="100%"/>
 
@@ -98,7 +98,7 @@ New and used cars, on-road price and EMI, slot-based test drives, auto-assigned 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=ash41106&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=a78bfa&langs_count=6&card_width=420"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=ash41106&layout=compact&hide_border=true&title_color=8b5cf6&langs_count=6&card_width=420" alt="Top languages: Python, JavaScript, HTML"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=ash41106&layout=compact&hide_border=true&title_color=8b5cf6&langs_count=6&card_width=420" alt="Most used languages: Python, TypeScript, JavaScript, CSS, HTML"/>
 </picture>
 
 </div>
