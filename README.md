@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="assets/header.svg" alt="Ashpreet Singh — Full-stack developer, Go and Python, two-time hackathon winner, NSUT IT" width="100%"/>
+<img src="assets/header-v2.svg" alt="Ashpreet Singh — Full-stack developer, Java and Python, two-time hackathon winner, NSUT IT" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Ex-SWE+Intern+%40+IndiaMART+%E2%80%94+Backend+Systems;1st+Prize+%E2%80%94+HackIIITD+%2B+Devlympics+%F0%9F%8F%86;Building+Focs%3A+AI-powered+study+platform+%F0%9F%93%9A;Java+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+AWS" alt="Former Software Engineering Intern at IndiaMART, Backend Systems. 1st Prize at HackIIITD and Devlympics. Building Focs, an AI-powered study platform. Java, Python, TypeScript, FastAPI, AWS."/>
 
